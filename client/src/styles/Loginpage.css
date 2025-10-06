@@ -1,0 +1,113 @@
+/* 🌈 Modern Login Page CSS */
+
+/* Color Variables */
+:root {
+--primary-color: #007bff;
+--secondary-color: #00c497;
+--background-gradient: linear-gradient(135deg, #007bff 0%, #00c497 100%);
+--text-color: #222;
+--card-bg: #ffffff;
+--shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+/* Page Layout */
+.login-page {
+height: 100vh;
+width: 100vw;
+display: flex;
+align-items: center;
+justify-content: center;
+background: var(--background-gradient);
+font-family: "Poppins", sans-serif;
+padding: 20px;
+}
+
+/* Login Form Card */
+.login-form {
+background: var(--card-bg);
+box-shadow: 0 8px 20px var(--shadow-color);
+padding: 40px 35px;
+width: 90%;
+max-width: 400px;
+border-radius: 12px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form:hover {
+transform: translateY(-3px);
+box-shadow: 0 10px 25px var(--shadow-color);
+}
+
+/* Heading */
+.login-form h1 {
+text-align: center;
+font-weight: 600;
+font-size: 26px;
+color: var(--primary-color);
+margin-bottom: 25px;
+}
+
+/* Input Fields */
+.login-form input {
+border-radius: 6px;
+padding: 10px;
+border: 1px solid #ccc;
+transition: all 0.2s ease;
+}
+
+.login-form input:focus {
+border-color: var(--primary-color) !important;
+box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+/* Buttons */
+.login-form button {
+background: var(--primary-color);
+color: white;
+border: none;
+width: 100%;
+padding: 12px;
+font-size: 16px;
+border-radius: 6px;
+cursor: pointer;
+transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-form button:hover {
+background: var(--secondary-color);
+transform: scale(1.02);
+}
+
+/* Links */
+.login-form a {
+color: var(--primary-color);
+font-weight: 500;
+text-decoration: none;
+}
+
+.login-form a:hover {
+color: var(--secondary-color);
+text-decoration: underline;
+}
+
+/* Flex alignment for link + button */
+.d-flex.justify-content-between {
+align-items: center;
+margin-top: 15px;
+gap: 10px;
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.login-form {
+width: 100%;
+padding: 25px 20px;
+}
+
+.login-form h1 {
+font-size: 22px;
+}
+}
